@@ -2,9 +2,9 @@
 
 [下载中英文事件台账 / Download bilingual register](香港网络安全事件台账.xlsx)　[原始 26 条记录存档](香港网络安全事件.md)
 
-2026-12-28（香港时间）复核。中文与 English 工作表各 172 条，按 HK 编号对应。本轮新增 5 条，更新 5 条。HK-168 至 HK-171 为仿冒警报，不代表机构系统遭入侵。HK-172 补录 CMA 检定中心事故。友邦香港 HK-152 为未经证实的售卖声称。事件台账引用监管调查、机构声明和新闻报道，疑似个案不能计作已确认外泄。
+2026-12-28（香港时间）复核。中文与 English 工作表各 173 条，按 HK 编号对应。HK-173 补录南戈壁资源（01878.HK）12 月 23 日披露的勒索软件事件。HK-168 至 HK-171 为仿冒警报，不代表机构系统遭入侵。HK-172 补录 CMA 检定中心事故。友邦香港 HK-152 为未经证实的售卖声称。事件台账引用监管调查、机构声明和新闻报道，疑似个案不能计作已确认外泄。
 
-The Chinese and English tabs contain the same 172 records. Match rows by case ID. Dates may refer to an incident, disclosure, regulatory response or case year. Unverified claims and grouped reports are included. Row counts do not measure the number of confirmed breaches.
+The Chinese and English tabs contain the same 173 records. Match rows by case ID. Dates may refer to an incident, disclosure, regulatory response or case year. Unverified claims and grouped reports are included. Row counts do not measure the number of confirmed breaches.
 
 Excel 收录 2006 至 2026 年间的公开资料，仅按要求更新。案例年取自公署编号，月或年精度的日期仅按显示精度引用。联合调查可能涵盖多宗事件，匿名案例与具名公告也可能重叠。请勿将记录行数当作全港事故总数。监管要求不代表已完成整改。
 
