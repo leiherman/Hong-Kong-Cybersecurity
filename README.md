@@ -10,6 +10,17 @@ Excel 收录 2006 至 2026 年间的公开资料，仅按要求更新。案例�
 
 2026-12-26 复核了 GovCERT 公开目录的 14 对中英文 PDF 及 DPO G20，29 份均与官网文件逐字节一致。G20 为 v1.11（2024-07，57 页）。
 
+## HKCERT 网络保安快速指南
+
+HKCERT 于 2026-12-08 发布《網絡保安快速指南》（Cybersecurity Quick Guide）1.0 版。以下为 2026-12-29 核对的官方原件，供机构自查及 SRAA 访谈准备使用。
+
+| 语言 | 本地 PDF | 官方网页 |
+|---|---|---|
+| 繁体中文 | [網絡保安快速指南 · 26 页](HKCERT/CybersecurityQuickGuide-TC.pdf) | [HKCERT 繁中版](https://www.hkcert.org/tc/security-guideline/cybersecurity-quick-guide) |
+| English | [Cybersecurity Quick Guide · 24 pages](HKCERT/CybersecurityQuickGuide-EN.pdf) | [HKCERT English](https://www.hkcert.org/security-guideline/cybersecurity-quick-guide) |
+
+自查时先看第 1、2 节的四个问题和检视清单，再用第 5 节的八项行动安排整改，按第 7 节的十一项控制范畴核对证据。发生事故时可直接查阅第 8 节的遏制、证据保留、评估及沟通指引。
+
 ## 本地原件目录
 
 覆盖 GovCERT 政府保安政策及指引公开栏目。版本栏沿用 2026-09-16 的核验记录，引用时请核对所用语种的封面。
