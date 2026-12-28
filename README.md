@@ -33,6 +33,10 @@ Excel 收录 2006 至 2026 年间的公开资料，仅按要求更新。案例�
 
 ## 公营机构管治与上线前独立测试
 
+[原件核查记录与中英文条文索引](GC6-2024-and-independent-tests.md) · [向数字政策办公室索取原件的申请草稿](DPO-information-request.md)
+
+2026-12-28 更新。已核对库内 29 份 PDF 和公开政府资料。两份目标原件均未取得，以下引用仅供查证。
+
 **GC2024/06 · Strengthen security governance of public bodies** 为检索别名。[G3 第 3 节](G3_EN.pdf#page=18) 引用的正式题名为 General Circular No. 6/2024 — Strengthening the Governance and Security of IT Systems，日期为 2024-08-06。通告全文待补。
 
 [政府就公营机构的立法会答复，第 3 部分](https://www.info.gov.hk/gia/general/202503/26/P2025032600242.htm) 说明政府部门及其辖下公营机构须安排独立第三方在系统上线前进行额外压力及保安测试，至少每两年进行一次系统保安风险评估。[DPO 项目管治说明](https://www.digitalpolicy.gov.hk/en/news/speeches/2024/11/sp_20241116.html) 介绍重大项目由高层担任项目负责人（PPIC）的安排。
